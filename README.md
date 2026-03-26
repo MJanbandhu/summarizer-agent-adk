@@ -13,10 +13,7 @@ It is designed as a minimal, production-ready example focusing on **agent struct
 
 Base URL:
 
-```
-https://summarizer-agent-559528084308.us-central1.run.app
-```
-
+[https://summarizer-agent-559528084308.us-central1.run.app](https://summarizer-agent-559528084308.us-central1.run.app)
 ---
 
 ## Features
