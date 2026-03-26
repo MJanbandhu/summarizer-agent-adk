@@ -1,0 +1,5 @@
+google-adk==1.14.0
+fastapi
+uvicorn
+google-genai
+pydantic
